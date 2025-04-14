@@ -1,11 +1,11 @@
 {
   "extensionDescription": {
-    "description": "Extension description",
-    "message": "Chrome extension boilerplate developed with Vite, React and Typescript"
+    "description": "Testing chrome extension",
+    "message": "zenatron chrome extension test"
   },
   "extensionName": {
-    "description": "Extension name",
-    "message": "Chrome extension boilerplate"
+    "description": "zenatron chrome extension test",
+    "message": "zenatron chrome extension test"
   },
   "toggleTheme": {
     "message": "Toggle theme"
@@ -15,16 +15,16 @@
   },
   "greeting": {
     "description": "Greeting message",
-    "message": "Hello, My name is $NAME$",
+    "message": "Hello, My name is zenatron",
     "placeholders": {
       "name": {
         "content": "$1",
-        "example": "John Doe"
+        "example": "zenatron"
       }
     }
   },
   "hello": {
     "description": "Placeholder example",
-    "message": "Hello $1"
+    "message": "Hello zenatron"
   }
 }

@@ -1,13 +1,13 @@
 {
-  "name": "chrome-extension-boilerplate-react-vite",
-  "version": "0.4.3",
-  "description": "chrome extension boilerplate",
+  "name": "zenatron-chrome-extension-test",
+  "version": "0.1.0",
+  "description": "zenatron chrome extension test",
   "license": "MIT",
   "private": true,
   "sideEffects": false,
   "repository": {
     "type": "git",
-    "url": "https://github.com/Jonghakseo/chrome-extension-boilerplate-react-vite.git"
+    "url": "https://github.com/zenatron/chrome-ext-test.git"
   },
   "type": "module",
   "scripts": {
